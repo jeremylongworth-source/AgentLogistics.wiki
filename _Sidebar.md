@@ -5,6 +5,7 @@
 - [[Project Scope]]
 - [[Repository Structure]]
 - [[Using Skills]]
+- [[GitHub Skill Install]]
 - [[Skill Authoring]]
 - [[Validation and Testing]]
 - [[Skillsets]]

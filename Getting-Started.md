@@ -52,9 +52,13 @@ It is the reference implementation for the skill package standard and shows the
 expected split between `SKILL.md`, references, agent metadata, calculations,
 validation, and tests.
 
+To preview or install this skill through GitHub CLI agent skills, see
+[[GitHub Skill Install]].
+
 ## Current Release State
 
-AgentLogistics is public and pre-v1.
+AgentLogistics is public, pre-v1, and published as
+`v0.1.0-public-preview` for GitHub CLI agent-skill installation.
 
 Current v1 audit verdict: `V1_PARTIALLY_READY`.
 

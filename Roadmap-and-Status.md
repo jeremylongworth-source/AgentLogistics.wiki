@@ -35,13 +35,14 @@
 
 `V1_PARTIALLY_READY`
 
-The repository is public-ready as a pre-v1 release-candidate project. It should
-not be described as v1 until the AL-25 hardening conditions are complete.
+The repository is public-ready as a pre-v1 release-candidate project and has a
+`v0.1.0-public-preview` GitHub CLI agent-skill release. It should not be
+described as v1 until the AL-25 hardening conditions are complete.
 
 ## Next Development Focus
 
 - Live model evaluation harness.
-- External source freshness and reachability checks.
+- Source freshness review over time.
 - Expanded calculation regression fixtures.
-- CI workflow.
+- Branch protection and repository-setting review.
 - v1 release notes and tag preparation after gates pass.
