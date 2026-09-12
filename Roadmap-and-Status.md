@@ -1,6 +1,8 @@
-# Roadmap and Status
+# Roadmap And Status
 
-`ROADMAP.md` is the development authority for AgentLogistics.
+ROADMAP.md is the development authority for AgentLogistics. This page
+summarizes the current execution state; it does not replace the roadmap or
+wave handoffs.
 
 ## Completed Waves
 
@@ -33,16 +35,24 @@
 
 ## Current Verdict
 
-`V1_PARTIALLY_READY`
+V1_PARTIALLY_READY
 
 The repository is public-ready as a pre-v1 release-candidate project and has a
-`v0.1.0-public-preview` GitHub CLI agent-skill release. It should not be
-described as v1 until the AL-25 hardening conditions are complete.
+v0.1.0-public-preview GitHub CLI agent-skill release. It must not be described
+as v1 until the AL-25 hardening conditions are complete.
 
 ## Next Development Focus
 
-- Live model evaluation harness.
-- Source freshness review over time.
-- Expanded calculation regression fixtures.
-- Branch protection and repository-setting review.
-- v1 release notes and tag preparation after gates pass.
+- Live model evaluation for representative skills, skillsets, specializations,
+  and repository-wide integration scenarios.
+- Review recurring source-link audit results and record freshness decisions.
+- Expand independent numerical fixtures for calculation-heavy skills.
+- Keep CI and source-link auditing visible and decide whether checks are
+  required before v1 tagging.
+- Prepare v1 release notes and a tag only after the gates pass.
+
+## Evidence
+
+- Main audit: docs/development/AL-25-v1-release-candidate-audit.md
+- Hardening note: docs/development/v1-hardening-ci.md
+- Final handoff: docs/development/handoffs/AL-25-final-handoff.md

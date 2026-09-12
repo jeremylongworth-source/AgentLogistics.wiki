@@ -1,25 +1,21 @@
 # Getting Started
 
-This page explains the shortest path from clone to a validated local copy.
+Use this path to move from a clean clone to a validated local copy and a first
+skill inspection.
 
 ## Prerequisites
 
 - Git
 - PowerShell
-- Python available as `python`
+- Python available as python
 
-No package install is currently required for repository validation.
+The repository validation gate does not currently require a package install.
 
-## Clone
+## Clone And Validate
 
 ```powershell
 git clone https://github.com/jeremylongworth-source/AgentLogistics.git
 cd AgentLogistics
-```
-
-## Validate
-
-```powershell
 .\scripts\validate-all.ps1
 ```
 
@@ -29,16 +25,19 @@ Expected result:
 All AgentLogistics validation checks passed.
 ```
 
-## First Useful Read
+GitHub Actions runs the same repository validation on pushes, pull requests,
+and manual dispatches. A separate scheduled and manual workflow audits source
+links in specialization source maps.
 
-Read these files in order:
+## Read In This Order
 
-1. `README.md`
-2. `docs/architecture/domain-contract.md`
-3. `docs/standards/skill-authoring-standard.md`
-4. `docs/standards/research-and-evidence-standard.md`
-5. `docs/standards/calculation-standard.md`
-6. `tests/README.md`
+1. README.md
+2. docs/architecture/domain-contract.md
+3. docs/architecture/scope-boundaries.md
+4. docs/standards/skill-authoring-standard.md
+5. docs/standards/research-and-evidence-standard.md
+6. docs/standards/calculation-standard.md
+7. tests/README.md
 
 ## First Useful Skill
 
@@ -48,19 +47,19 @@ Start with:
 skills/inventory-control/calculate-reorder-point/
 ```
 
-It is the reference implementation for the skill package standard and shows the
-expected split between `SKILL.md`, references, agent metadata, calculations,
-validation, and tests.
+It is the reference package for the skill shape and shows the separation
+between SKILL.md, references, agent metadata, calculations, validation, and
+tests.
 
-To preview or install this skill through GitHub CLI agent skills, see
-[[GitHub Skill Install]].
+For a role-shaped task, use a package under skillsets/. For jurisdiction,
+industry, mode, or other source-sensitive work, use a package under
+specializations/.
 
-## Current Release State
+## Public Release Boundary
 
 AgentLogistics is public, pre-v1, and published as
-`v0.1.0-public-preview` for GitHub CLI agent-skill installation.
-
-Current v1 audit verdict: `V1_PARTIALLY_READY`.
+v0.1.0-public-preview for GitHub CLI agent-skill installation. The current
+v1 audit verdict is V1_PARTIALLY_READY.
 
 Do not treat the repository as a certified logistics, legal, regulatory,
 engineering, safety, customs, food safety, dangerous-goods, or live-system
