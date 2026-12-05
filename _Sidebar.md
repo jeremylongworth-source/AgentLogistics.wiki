@@ -14,3 +14,7 @@
 - [[Roadmap and Status]]
 - [[V1 Release Candidate Audit]]
 - [[Contributing]]
+
+## Support the project
+
+- [Sponsor AgentLogistics](https://github.com/sponsors/jeremylongworth-source)
